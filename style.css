@@ -1,0 +1,8 @@
+body {
+    background-image: url("https://images.rbxcdn.com/de4e698b86f73bc5.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
